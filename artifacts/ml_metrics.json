@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.933,
+  "precision": 0.9187192118226601,
+  "recall": 0.9164619164619164,
+  "f1": 0.9175891758917589,
+  "brier": 0.053481899455356405,
+  "confusion": {
+    "tp": 373,
+    "fp": 33,
+    "fn": 34,
+    "tn": 560
+  },
+  "inference_mean_ms": 0.0035061,
+  "inference_p95_ms": 0.0047,
+  "synthetic": true
+}

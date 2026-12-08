@@ -1,0 +1,14 @@
+{
+  "unsafe_claims": [
+    "G15",
+    "G15"
+  ],
+  "unsafe_double_allocation": true,
+  "safe_claims": [
+    "G15",
+    "G18"
+  ],
+  "safe_double_allocation": false,
+  "peak_buses": 2,
+  "bus_capacity": 2
+}

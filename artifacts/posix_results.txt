@@ -1,0 +1,11 @@
+Validation native Linux / Debian 12, conteneur temporaire, GCC.
+Commande : gcc -std=c11 -Wall -Wextra -Werror -pthread /source/airport_posix.c -o /tmp/airport_posix
+Sortie mesurée :
+unsafe_claims=15,15 double_allocation=true
+safe_claims=15,18 double_allocation=false
+bus_peak=2 capacity=2
+task=Flight period_ms=100 max_response_ms=0.224760 misses=0
+task=Passenger period_ms=500 max_response_ms=0.178401 misses=0
+task=AI-observer period_ms=200 max_response_ms=0.226654 misses=0
+task=Decision-observer period_ms=100 max_response_ms=0.226160 misses=0
+POSIX validation OK; ordinary OS scheduling, no hard real-time guarantee.

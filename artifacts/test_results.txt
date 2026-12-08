@@ -1,0 +1,16 @@
+test_data_and_risk_direction (test_system.ModelAndNetworkTests.test_data_and_risk_direction) ... ok
+test_invalid_frames (test_system.ModelAndNetworkTests.test_invalid_frames) ... ok
+test_real_processes_and_tcp_burst (test_system.ModelAndNetworkTests.test_real_processes_and_tcp_burst) ... ok
+test_race_and_capacity (test_system.ResourceTests.test_race_and_capacity) ... ok
+test_stress_gate_exclusion (test_system.ResourceTests.test_stress_gate_exclusion) ... ok
+test_timeout_release_and_idempotence (test_system.ResourceTests.test_timeout_release_and_idempotence) ... ok
+test_dm_resolves_tight_deadline (test_system.SchedulerTests.test_dm_resolves_tight_deadline) ... ok
+test_edf_constrained_deadlines_need_demand_check (test_system.SchedulerTests.test_edf_constrained_deadlines_need_demand_check) ... ok
+test_intelligence_uses_only_idle_hard_slots (test_system.SchedulerTests.test_intelligence_uses_only_idle_hard_slots) ... ok
+test_manual_preemption_and_deadline (test_system.SchedulerTests.test_manual_preemption_and_deadline) ... ok
+test_unfinished_and_late_jobs_are_counted (test_system.SchedulerTests.test_unfinished_and_late_jobs_are_counted) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.816s
+
+OK

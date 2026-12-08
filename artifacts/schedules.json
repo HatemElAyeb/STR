@@ -1,0 +1,2714 @@
+{
+  "normal": {
+    "RM": {
+      "policy": "RM",
+      "horizon": 200,
+      "utilization": 0.26,
+      "deadline_misses": 0,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 2
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 6
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 14
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 22
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 42
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 54
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 62
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 82
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 102
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 106
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 114
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 122
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 142
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 154
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 162
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 182
+        }
+      ],
+      "misses": [],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 2,
+          "task": "Safety"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "task": "Flow"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "task": "AI"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "task": "idle"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "task": "Safety"
+        },
+        {
+          "start": 22,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "task": "Safety"
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 54,
+          "task": "Flow"
+        },
+        {
+          "start": 54,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "task": "Safety"
+        },
+        {
+          "start": 62,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "task": "Safety"
+        },
+        {
+          "start": 82,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 102,
+          "task": "Safety"
+        },
+        {
+          "start": 102,
+          "end": 106,
+          "task": "Flow"
+        },
+        {
+          "start": 106,
+          "end": 114,
+          "task": "AI"
+        },
+        {
+          "start": 114,
+          "end": 120,
+          "task": "idle"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "task": "Safety"
+        },
+        {
+          "start": 122,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "task": "Safety"
+        },
+        {
+          "start": 142,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 154,
+          "task": "Flow"
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "task": "Safety"
+        },
+        {
+          "start": 162,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "task": "Safety"
+        },
+        {
+          "start": 182,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "DM": {
+      "policy": "DM",
+      "horizon": 200,
+      "utilization": 0.26,
+      "deadline_misses": 0,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 6
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 4
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 14
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 22
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 42
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 54
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 62
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 82
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 106
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 104
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 114
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 122
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 142
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 154
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 162
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 182
+        }
+      ],
+      "misses": [],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 4,
+          "task": "Flow"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "task": "Safety"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "task": "AI"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "task": "idle"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "task": "Safety"
+        },
+        {
+          "start": 22,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "task": "Safety"
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 54,
+          "task": "Flow"
+        },
+        {
+          "start": 54,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "task": "Safety"
+        },
+        {
+          "start": 62,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "task": "Safety"
+        },
+        {
+          "start": 82,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 104,
+          "task": "Flow"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "task": "Safety"
+        },
+        {
+          "start": 106,
+          "end": 114,
+          "task": "AI"
+        },
+        {
+          "start": 114,
+          "end": 120,
+          "task": "idle"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "task": "Safety"
+        },
+        {
+          "start": 122,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "task": "Safety"
+        },
+        {
+          "start": 142,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 154,
+          "task": "Flow"
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "task": "Safety"
+        },
+        {
+          "start": 162,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "task": "Safety"
+        },
+        {
+          "start": 182,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "EDF": {
+      "policy": "EDF",
+      "horizon": 200,
+      "utilization": 0.26,
+      "deadline_misses": 0,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 6
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 4
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 14
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 22
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 42
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 54
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 62
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 82
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 106
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 104
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 114
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 122
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 142
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 154
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 162
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 182
+        }
+      ],
+      "misses": [],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 4,
+          "task": "Flow"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "task": "Safety"
+        },
+        {
+          "start": 6,
+          "end": 14,
+          "task": "AI"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "task": "idle"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "task": "Safety"
+        },
+        {
+          "start": 22,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "task": "Safety"
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 54,
+          "task": "Flow"
+        },
+        {
+          "start": 54,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "task": "Safety"
+        },
+        {
+          "start": 62,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "task": "Safety"
+        },
+        {
+          "start": 82,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 104,
+          "task": "Flow"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "task": "Safety"
+        },
+        {
+          "start": 106,
+          "end": 114,
+          "task": "AI"
+        },
+        {
+          "start": 114,
+          "end": 120,
+          "task": "idle"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "task": "Safety"
+        },
+        {
+          "start": 122,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "task": "Safety"
+        },
+        {
+          "start": 142,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 154,
+          "task": "Flow"
+        },
+        {
+          "start": 154,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "task": "Safety"
+        },
+        {
+          "start": 162,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "task": "Safety"
+        },
+        {
+          "start": 182,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "analysis": {
+      "RM": {
+        "Safety": {
+          "response_bound_ms": 2,
+          "deadline_ms": 20,
+          "schedulable": true
+        },
+        "Flow": {
+          "response_bound_ms": 6,
+          "deadline_ms": 15,
+          "schedulable": true
+        },
+        "AI": {
+          "response_bound_ms": 14,
+          "deadline_ms": 80,
+          "schedulable": true
+        }
+      },
+      "DM": {
+        "Flow": {
+          "response_bound_ms": 4,
+          "deadline_ms": 15,
+          "schedulable": true
+        },
+        "Safety": {
+          "response_bound_ms": 6,
+          "deadline_ms": 20,
+          "schedulable": true
+        },
+        "AI": {
+          "response_bound_ms": 14,
+          "deadline_ms": 80,
+          "schedulable": true
+        }
+      },
+      "EDF": {
+        "hyperperiod": 100,
+        "schedulable": true,
+        "violations": []
+      }
+    }
+  },
+  "tight": {
+    "RM": {
+      "policy": "RM",
+      "horizon": 200,
+      "utilization": 0.46,
+      "deadline_misses": 2,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 4
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 10,
+          "remaining": 0,
+          "finish": 12
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 26
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 24
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 44
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 58
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 64
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 84
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 104
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 110,
+          "remaining": 0,
+          "finish": 112
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 126
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 124
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 144
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 158
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 164
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 184
+        }
+      ],
+      "misses": [
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 10,
+          "remaining": 0,
+          "finish": 12
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 110,
+          "remaining": 0,
+          "finish": 112
+        }
+      ],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 4,
+          "task": "Safety"
+        },
+        {
+          "start": 4,
+          "end": 12,
+          "task": "Flow"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "task": "AI"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "task": "Safety"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "task": "AI"
+        },
+        {
+          "start": 26,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "task": "Safety"
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "task": "Flow"
+        },
+        {
+          "start": 58,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 64,
+          "task": "Safety"
+        },
+        {
+          "start": 64,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "task": "Safety"
+        },
+        {
+          "start": 84,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 104,
+          "task": "Safety"
+        },
+        {
+          "start": 104,
+          "end": 112,
+          "task": "Flow"
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "task": "AI"
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "task": "Safety"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "task": "AI"
+        },
+        {
+          "start": 126,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "task": "Safety"
+        },
+        {
+          "start": 144,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "task": "Flow"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 164,
+          "task": "Safety"
+        },
+        {
+          "start": 164,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "task": "Safety"
+        },
+        {
+          "start": 184,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "DM": {
+      "policy": "DM",
+      "horizon": 200,
+      "utilization": 0.46,
+      "deadline_misses": 0,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 12
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 10,
+          "remaining": 0,
+          "finish": 8
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 26
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 24
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 44
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 58
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 64
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 84
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 112
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 110,
+          "remaining": 0,
+          "finish": 108
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 126
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 124
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 144
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 158
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 164
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 184
+        }
+      ],
+      "misses": [],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 8,
+          "task": "Flow"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "task": "Safety"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "task": "AI"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "task": "Safety"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "task": "AI"
+        },
+        {
+          "start": 26,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "task": "Safety"
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "task": "Flow"
+        },
+        {
+          "start": 58,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 64,
+          "task": "Safety"
+        },
+        {
+          "start": 64,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "task": "Safety"
+        },
+        {
+          "start": 84,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 108,
+          "task": "Flow"
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "task": "Safety"
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "task": "AI"
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "task": "Safety"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "task": "AI"
+        },
+        {
+          "start": 126,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "task": "Safety"
+        },
+        {
+          "start": 144,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "task": "Flow"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 164,
+          "task": "Safety"
+        },
+        {
+          "start": 164,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "task": "Safety"
+        },
+        {
+          "start": 184,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "EDF": {
+      "policy": "EDF",
+      "horizon": 200,
+      "utilization": 0.46,
+      "deadline_misses": 0,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 12
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 10,
+          "remaining": 0,
+          "finish": 8
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 26
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 24
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 44
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 58
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 64
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 84
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 112
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 110,
+          "remaining": 0,
+          "finish": 108
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 126
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 124
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 144
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 158
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 164
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 184
+        }
+      ],
+      "misses": [],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 8,
+          "task": "Flow"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "task": "Safety"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "task": "AI"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "task": "Safety"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "task": "AI"
+        },
+        {
+          "start": 26,
+          "end": 40,
+          "task": "idle"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "task": "Safety"
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "task": "idle"
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "task": "Flow"
+        },
+        {
+          "start": 58,
+          "end": 60,
+          "task": "idle"
+        },
+        {
+          "start": 60,
+          "end": 64,
+          "task": "Safety"
+        },
+        {
+          "start": 64,
+          "end": 80,
+          "task": "idle"
+        },
+        {
+          "start": 80,
+          "end": 84,
+          "task": "Safety"
+        },
+        {
+          "start": 84,
+          "end": 100,
+          "task": "idle"
+        },
+        {
+          "start": 100,
+          "end": 108,
+          "task": "Flow"
+        },
+        {
+          "start": 108,
+          "end": 112,
+          "task": "Safety"
+        },
+        {
+          "start": 112,
+          "end": 120,
+          "task": "AI"
+        },
+        {
+          "start": 120,
+          "end": 124,
+          "task": "Safety"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "task": "AI"
+        },
+        {
+          "start": 126,
+          "end": 140,
+          "task": "idle"
+        },
+        {
+          "start": 140,
+          "end": 144,
+          "task": "Safety"
+        },
+        {
+          "start": 144,
+          "end": 150,
+          "task": "idle"
+        },
+        {
+          "start": 150,
+          "end": 158,
+          "task": "Flow"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "task": "idle"
+        },
+        {
+          "start": 160,
+          "end": 164,
+          "task": "Safety"
+        },
+        {
+          "start": 164,
+          "end": 180,
+          "task": "idle"
+        },
+        {
+          "start": 180,
+          "end": 184,
+          "task": "Safety"
+        },
+        {
+          "start": 184,
+          "end": 200,
+          "task": "idle"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "analysis": {
+      "RM": {
+        "Safety": {
+          "response_bound_ms": 4,
+          "deadline_ms": 20,
+          "schedulable": true
+        },
+        "Flow": {
+          "response_bound_ms": 12,
+          "deadline_ms": 10,
+          "schedulable": false
+        },
+        "AI": {
+          "response_bound_ms": 26,
+          "deadline_ms": 80,
+          "schedulable": true
+        }
+      },
+      "DM": {
+        "Flow": {
+          "response_bound_ms": 8,
+          "deadline_ms": 10,
+          "schedulable": true
+        },
+        "Safety": {
+          "response_bound_ms": 12,
+          "deadline_ms": 20,
+          "schedulable": true
+        },
+        "AI": {
+          "response_bound_ms": 26,
+          "deadline_ms": 80,
+          "schedulable": true
+        }
+      },
+      "EDF": {
+        "hyperperiod": 100,
+        "schedulable": true,
+        "violations": []
+      }
+    }
+  },
+  "overload": {
+    "RM": {
+      "policy": "RM",
+      "horizon": 200,
+      "utilization": 1.2,
+      "deadline_misses": 6,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 10
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 35
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 200
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 30
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 50
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 75
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 70
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 90
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 110
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 135
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 40,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 130
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 150
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 175
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 170
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 190
+        }
+      ],
+      "misses": [
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 35
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 200
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 75
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 135
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 40,
+          "finish": null
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 175
+        }
+      ],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 10,
+          "task": "Safety"
+        },
+        {
+          "start": 10,
+          "end": 20,
+          "task": "Flow"
+        },
+        {
+          "start": 20,
+          "end": 30,
+          "task": "Safety"
+        },
+        {
+          "start": 30,
+          "end": 35,
+          "task": "Flow"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "task": "AI"
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "task": "Safety"
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "task": "Flow"
+        },
+        {
+          "start": 60,
+          "end": 70,
+          "task": "Safety"
+        },
+        {
+          "start": 70,
+          "end": 75,
+          "task": "Flow"
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "task": "AI"
+        },
+        {
+          "start": 80,
+          "end": 90,
+          "task": "Safety"
+        },
+        {
+          "start": 90,
+          "end": 100,
+          "task": "AI"
+        },
+        {
+          "start": 100,
+          "end": 110,
+          "task": "Safety"
+        },
+        {
+          "start": 110,
+          "end": 120,
+          "task": "Flow"
+        },
+        {
+          "start": 120,
+          "end": 130,
+          "task": "Safety"
+        },
+        {
+          "start": 130,
+          "end": 135,
+          "task": "Flow"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "task": "AI"
+        },
+        {
+          "start": 140,
+          "end": 150,
+          "task": "Safety"
+        },
+        {
+          "start": 150,
+          "end": 160,
+          "task": "Flow"
+        },
+        {
+          "start": 160,
+          "end": 170,
+          "task": "Safety"
+        },
+        {
+          "start": 170,
+          "end": 175,
+          "task": "Flow"
+        },
+        {
+          "start": 175,
+          "end": 180,
+          "task": "AI"
+        },
+        {
+          "start": 180,
+          "end": 190,
+          "task": "Safety"
+        },
+        {
+          "start": 190,
+          "end": 200,
+          "task": "AI"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "DM": {
+      "policy": "DM",
+      "horizon": 200,
+      "utilization": 1.2,
+      "deadline_misses": 4,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 25
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 15
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 200
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 35
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 50
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 65
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 75
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 90
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 125
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 115
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 40,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 135
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 150
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 165
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 0,
+          "finish": 175
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 0,
+          "finish": 190
+        }
+      ],
+      "misses": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 25
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 200
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 125
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 40,
+          "finish": null
+        }
+      ],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 15,
+          "task": "Flow"
+        },
+        {
+          "start": 15,
+          "end": 35,
+          "task": "Safety"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "task": "AI"
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "task": "Safety"
+        },
+        {
+          "start": 50,
+          "end": 65,
+          "task": "Flow"
+        },
+        {
+          "start": 65,
+          "end": 75,
+          "task": "Safety"
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "task": "AI"
+        },
+        {
+          "start": 80,
+          "end": 90,
+          "task": "Safety"
+        },
+        {
+          "start": 90,
+          "end": 100,
+          "task": "AI"
+        },
+        {
+          "start": 100,
+          "end": 115,
+          "task": "Flow"
+        },
+        {
+          "start": 115,
+          "end": 135,
+          "task": "Safety"
+        },
+        {
+          "start": 135,
+          "end": 140,
+          "task": "AI"
+        },
+        {
+          "start": 140,
+          "end": 150,
+          "task": "Safety"
+        },
+        {
+          "start": 150,
+          "end": 165,
+          "task": "Flow"
+        },
+        {
+          "start": 165,
+          "end": 175,
+          "task": "Safety"
+        },
+        {
+          "start": 175,
+          "end": 180,
+          "task": "AI"
+        },
+        {
+          "start": 180,
+          "end": 190,
+          "task": "Safety"
+        },
+        {
+          "start": 190,
+          "end": 200,
+          "task": "AI"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "EDF": {
+      "policy": "EDF",
+      "horizon": 200,
+      "utilization": 1.2,
+      "deadline_misses": 12,
+      "assessed_jobs": 16,
+      "jobs": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 25
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 0,
+          "deadline": 15,
+          "remaining": 0,
+          "finish": 15
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 100
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 20,
+          "deadline": 40,
+          "remaining": 0,
+          "finish": 35
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 40,
+          "deadline": 60,
+          "remaining": 0,
+          "finish": 50
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 50,
+          "deadline": 65,
+          "remaining": 0,
+          "finish": 65
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 110
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 120
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 145
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 135
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 20,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 155
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 165
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 180
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 10,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 10,
+          "finish": null
+        }
+      ],
+      "misses": [
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 0,
+          "deadline": 20,
+          "remaining": 0,
+          "finish": 25
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 0,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 100
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 60,
+          "deadline": 80,
+          "remaining": 0,
+          "finish": 110
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 80,
+          "deadline": 100,
+          "remaining": 0,
+          "finish": 120
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 100,
+          "deadline": 120,
+          "remaining": 0,
+          "finish": 145
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 100,
+          "deadline": 115,
+          "remaining": 0,
+          "finish": 135
+        },
+        {
+          "task": "AI",
+          "index": 2,
+          "release": 100,
+          "deadline": 180,
+          "remaining": 20,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 120,
+          "deadline": 140,
+          "remaining": 0,
+          "finish": 155
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 140,
+          "deadline": 160,
+          "remaining": 0,
+          "finish": 165
+        },
+        {
+          "task": "Flow",
+          "index": 1,
+          "release": 150,
+          "deadline": 165,
+          "remaining": 0,
+          "finish": 180
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 160,
+          "deadline": 180,
+          "remaining": 10,
+          "finish": null
+        },
+        {
+          "task": "Safety",
+          "index": 0,
+          "release": 180,
+          "deadline": 200,
+          "remaining": 10,
+          "finish": null
+        }
+      ],
+      "timeline": [
+        {
+          "start": 0,
+          "end": 15,
+          "task": "Flow"
+        },
+        {
+          "start": 15,
+          "end": 35,
+          "task": "Safety"
+        },
+        {
+          "start": 35,
+          "end": 40,
+          "task": "AI"
+        },
+        {
+          "start": 40,
+          "end": 50,
+          "task": "Safety"
+        },
+        {
+          "start": 50,
+          "end": 65,
+          "task": "Flow"
+        },
+        {
+          "start": 65,
+          "end": 100,
+          "task": "AI"
+        },
+        {
+          "start": 100,
+          "end": 120,
+          "task": "Safety"
+        },
+        {
+          "start": 120,
+          "end": 135,
+          "task": "Flow"
+        },
+        {
+          "start": 135,
+          "end": 165,
+          "task": "Safety"
+        },
+        {
+          "start": 165,
+          "end": 180,
+          "task": "Flow"
+        },
+        {
+          "start": 180,
+          "end": 200,
+          "task": "AI"
+        }
+      ],
+      "soft_jobs": []
+    },
+    "analysis": {
+      "RM": {
+        "Safety": {
+          "response_bound_ms": 10,
+          "deadline_ms": 20,
+          "schedulable": true
+        },
+        "Flow": {
+          "response_bound_ms": 25,
+          "deadline_ms": 15,
+          "schedulable": false
+        },
+        "AI": {
+          "response_bound_ms": 110,
+          "deadline_ms": 80,
+          "schedulable": false
+        }
+      },
+      "DM": {
+        "Flow": {
+          "response_bound_ms": 15,
+          "deadline_ms": 15,
+          "schedulable": true
+        },
+        "Safety": {
+          "response_bound_ms": 25,
+          "deadline_ms": 20,
+          "schedulable": false
+        },
+        "AI": {
+          "response_bound_ms": 110,
+          "deadline_ms": 80,
+          "schedulable": false
+        }
+      },
+      "EDF": {
+        "hyperperiod": 100,
+        "schedulable": false,
+        "violations": [
+          {
+            "t": 20,
+            "demand": 25
+          },
+          {
+            "t": 80,
+            "demand": 110
+          },
+          {
+            "t": 100,
+            "demand": 120
+          }
+        ]
+      }
+    }
+  }
+}

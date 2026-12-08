@@ -1,0 +1,898 @@
+{
+  "processes": 3,
+  "snapshots": 1,
+  "concurrency": 1,
+  "flight_predictions": 3,
+  "tcp_request_reply_pairs": 4,
+  "elapsed_s": 0.027790699969045818,
+  "snapshots_per_second": 35.98326062725417,
+  "rtt_ms": [
+    27.245
+  ],
+  "results": [
+    {
+      "decisions": [
+        {
+          "flight": "TU701-0",
+          "risk": 0.934705053479966,
+          "ai_rtt_ms": 5.0089,
+          "inference_ms": 0.0109,
+          "gate": "G15",
+          "action": "fast_track",
+          "decision_ms": 6.38,
+          "simulated_response_ms": 24
+        },
+        {
+          "flight": "TU703-0",
+          "risk": 0.2826036478893672,
+          "ai_rtt_ms": 4.5038,
+          "inference_ms": 0.0222,
+          "gate": "G18",
+          "action": "standard",
+          "decision_ms": 6.386,
+          "simulated_response_ms": 32
+        },
+        {
+          "flight": "TU702-0",
+          "risk": 0.0004211904369247471,
+          "ai_rtt_ms": 5.0778,
+          "inference_ms": 0.013,
+          "gate": "G20",
+          "action": "standard",
+          "decision_ms": 6.3889,
+          "simulated_response_ms": 40
+        }
+      ],
+      "gate_state": {
+        "G15": "TU701-0",
+        "G18": "TU703-0",
+        "G20": "TU702-0"
+      },
+      "peak_buses": 2,
+      "elapsed_ms": 11.3578,
+      "events": [
+        {
+          "time": "10:05",
+          "type": "flight_delay",
+          "flight": "TU701",
+          "delay_min": 25
+        },
+        {
+          "time": "10:10",
+          "type": "gate_unavailable",
+          "gate": "G12"
+        },
+        {
+          "time": "10:10",
+          "type": "security_queue",
+          "people": 150
+        }
+      ],
+      "schedule": {
+        "policy": "EDF",
+        "horizon": 200,
+        "utilization": 0.26,
+        "deadline_misses": 0,
+        "assessed_jobs": 16,
+        "jobs": [
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 0,
+            "deadline": 20,
+            "remaining": 0,
+            "finish": 6
+          },
+          {
+            "task": "Flow",
+            "index": 1,
+            "release": 0,
+            "deadline": 15,
+            "remaining": 0,
+            "finish": 4
+          },
+          {
+            "task": "AI",
+            "index": 2,
+            "release": 0,
+            "deadline": 80,
+            "remaining": 0,
+            "finish": 14
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 20,
+            "deadline": 40,
+            "remaining": 0,
+            "finish": 22
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 40,
+            "deadline": 60,
+            "remaining": 0,
+            "finish": 42
+          },
+          {
+            "task": "Flow",
+            "index": 1,
+            "release": 50,
+            "deadline": 65,
+            "remaining": 0,
+            "finish": 54
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 60,
+            "deadline": 80,
+            "remaining": 0,
+            "finish": 62
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 80,
+            "deadline": 100,
+            "remaining": 0,
+            "finish": 82
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 100,
+            "deadline": 120,
+            "remaining": 0,
+            "finish": 106
+          },
+          {
+            "task": "Flow",
+            "index": 1,
+            "release": 100,
+            "deadline": 115,
+            "remaining": 0,
+            "finish": 104
+          },
+          {
+            "task": "AI",
+            "index": 2,
+            "release": 100,
+            "deadline": 180,
+            "remaining": 0,
+            "finish": 114
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 120,
+            "deadline": 140,
+            "remaining": 0,
+            "finish": 122
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 140,
+            "deadline": 160,
+            "remaining": 0,
+            "finish": 142
+          },
+          {
+            "task": "Flow",
+            "index": 1,
+            "release": 150,
+            "deadline": 165,
+            "remaining": 0,
+            "finish": 154
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 160,
+            "deadline": 180,
+            "remaining": 0,
+            "finish": 162
+          },
+          {
+            "task": "Safety",
+            "index": 0,
+            "release": 180,
+            "deadline": 200,
+            "remaining": 0,
+            "finish": 182
+          }
+        ],
+        "misses": [],
+        "timeline": [
+          {
+            "start": 0,
+            "end": 4,
+            "task": "Flow"
+          },
+          {
+            "start": 4,
+            "end": 6,
+            "task": "Safety"
+          },
+          {
+            "start": 6,
+            "end": 14,
+            "task": "AI"
+          },
+          {
+            "start": 14,
+            "end": 20,
+            "task": "TU701-0"
+          },
+          {
+            "start": 20,
+            "end": 22,
+            "task": "Safety"
+          },
+          {
+            "start": 22,
+            "end": 24,
+            "task": "TU701-0"
+          },
+          {
+            "start": 24,
+            "end": 32,
+            "task": "TU703-0"
+          },
+          {
+            "start": 32,
+            "end": 40,
+            "task": "TU702-0"
+          },
+          {
+            "start": 40,
+            "end": 42,
+            "task": "Safety"
+          },
+          {
+            "start": 42,
+            "end": 50,
+            "task": "idle"
+          },
+          {
+            "start": 50,
+            "end": 54,
+            "task": "Flow"
+          },
+          {
+            "start": 54,
+            "end": 60,
+            "task": "idle"
+          },
+          {
+            "start": 60,
+            "end": 62,
+            "task": "Safety"
+          },
+          {
+            "start": 62,
+            "end": 80,
+            "task": "idle"
+          },
+          {
+            "start": 80,
+            "end": 82,
+            "task": "Safety"
+          },
+          {
+            "start": 82,
+            "end": 100,
+            "task": "idle"
+          },
+          {
+            "start": 100,
+            "end": 104,
+            "task": "Flow"
+          },
+          {
+            "start": 104,
+            "end": 106,
+            "task": "Safety"
+          },
+          {
+            "start": 106,
+            "end": 114,
+            "task": "AI"
+          },
+          {
+            "start": 114,
+            "end": 120,
+            "task": "idle"
+          },
+          {
+            "start": 120,
+            "end": 122,
+            "task": "Safety"
+          },
+          {
+            "start": 122,
+            "end": 140,
+            "task": "idle"
+          },
+          {
+            "start": 140,
+            "end": 142,
+            "task": "Safety"
+          },
+          {
+            "start": 142,
+            "end": 150,
+            "task": "idle"
+          },
+          {
+            "start": 150,
+            "end": 154,
+            "task": "Flow"
+          },
+          {
+            "start": 154,
+            "end": 160,
+            "task": "idle"
+          },
+          {
+            "start": 160,
+            "end": 162,
+            "task": "Safety"
+          },
+          {
+            "start": 162,
+            "end": 180,
+            "task": "idle"
+          },
+          {
+            "start": 180,
+            "end": 182,
+            "task": "Safety"
+          },
+          {
+            "start": 182,
+            "end": 200,
+            "task": "idle"
+          }
+        ],
+        "soft_jobs": [
+          {
+            "id": "TU702-0",
+            "risk": 0.0004211904369247471,
+            "release": 0,
+            "cost": 8,
+            "order": 0,
+            "remaining": 0,
+            "finish": 40
+          },
+          {
+            "id": "TU703-0",
+            "risk": 0.2826036478893672,
+            "release": 0,
+            "cost": 8,
+            "order": 1,
+            "remaining": 0,
+            "finish": 32
+          },
+          {
+            "id": "TU701-0",
+            "risk": 0.934705053479966,
+            "release": 0,
+            "cost": 8,
+            "order": 2,
+            "remaining": 0,
+            "finish": 24
+          }
+        ]
+      }
+    }
+  ],
+  "trace": [
+    {
+      "id": "d7291d0f-b873-4b2a-916f-4c16124bb064",
+      "type": "airport_snapshot",
+      "origin": "Flight-Passenger",
+      "timestamp": "2026-12-08T06:07:01.358327+00:00",
+      "correlation_id": null,
+      "payload": {
+        "queue_people": 150,
+        "blocked_gate": "G12",
+        "intelligent": true,
+        "policy": "EDF",
+        "events": [
+          {
+            "time": "10:05",
+            "type": "flight_delay",
+            "flight": "TU701",
+            "delay_min": 25
+          },
+          {
+            "time": "10:10",
+            "type": "gate_unavailable",
+            "gate": "G12"
+          },
+          {
+            "time": "10:10",
+            "type": "security_queue",
+            "people": 150
+          }
+        ],
+        "flights": [
+          {
+            "id": "TU702-0",
+            "delay_min": 2,
+            "connection_min": 90,
+            "walk_m": 200,
+            "connecting_pax": 15,
+            "gate": "G18"
+          },
+          {
+            "id": "TU703-0",
+            "delay_min": 15,
+            "connection_min": 65,
+            "walk_m": 700,
+            "connecting_pax": 30,
+            "gate": "G20"
+          },
+          {
+            "id": "TU701-0",
+            "delay_min": 25,
+            "connection_min": 55,
+            "walk_m": 450,
+            "connecting_pax": 35,
+            "gate": "G12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c20aac23-94b4-4b75-a8a4-5086725eaede",
+      "type": "result",
+      "origin": "server",
+      "timestamp": "2026-12-08T06:07:01.385284+00:00",
+      "correlation_id": "d7291d0f-b873-4b2a-916f-4c16124bb064",
+      "payload": {
+        "decisions": [
+          {
+            "flight": "TU701-0",
+            "risk": 0.934705053479966,
+            "ai_rtt_ms": 5.0089,
+            "inference_ms": 0.0109,
+            "gate": "G15",
+            "action": "fast_track",
+            "decision_ms": 6.38,
+            "simulated_response_ms": 24
+          },
+          {
+            "flight": "TU703-0",
+            "risk": 0.2826036478893672,
+            "ai_rtt_ms": 4.5038,
+            "inference_ms": 0.0222,
+            "gate": "G18",
+            "action": "standard",
+            "decision_ms": 6.386,
+            "simulated_response_ms": 32
+          },
+          {
+            "flight": "TU702-0",
+            "risk": 0.0004211904369247471,
+            "ai_rtt_ms": 5.0778,
+            "inference_ms": 0.013,
+            "gate": "G20",
+            "action": "standard",
+            "decision_ms": 6.3889,
+            "simulated_response_ms": 40
+          }
+        ],
+        "gate_state": {
+          "G15": "TU701-0",
+          "G18": "TU703-0",
+          "G20": "TU702-0"
+        },
+        "peak_buses": 2,
+        "elapsed_ms": 11.3578,
+        "events": [
+          {
+            "time": "10:05",
+            "type": "flight_delay",
+            "flight": "TU701",
+            "delay_min": 25
+          },
+          {
+            "time": "10:10",
+            "type": "gate_unavailable",
+            "gate": "G12"
+          },
+          {
+            "time": "10:10",
+            "type": "security_queue",
+            "people": 150
+          }
+        ],
+        "schedule": {
+          "policy": "EDF",
+          "horizon": 200,
+          "utilization": 0.26,
+          "deadline_misses": 0,
+          "assessed_jobs": 16,
+          "jobs": [
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 0,
+              "deadline": 20,
+              "remaining": 0,
+              "finish": 6
+            },
+            {
+              "task": "Flow",
+              "index": 1,
+              "release": 0,
+              "deadline": 15,
+              "remaining": 0,
+              "finish": 4
+            },
+            {
+              "task": "AI",
+              "index": 2,
+              "release": 0,
+              "deadline": 80,
+              "remaining": 0,
+              "finish": 14
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 20,
+              "deadline": 40,
+              "remaining": 0,
+              "finish": 22
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 40,
+              "deadline": 60,
+              "remaining": 0,
+              "finish": 42
+            },
+            {
+              "task": "Flow",
+              "index": 1,
+              "release": 50,
+              "deadline": 65,
+              "remaining": 0,
+              "finish": 54
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 60,
+              "deadline": 80,
+              "remaining": 0,
+              "finish": 62
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 80,
+              "deadline": 100,
+              "remaining": 0,
+              "finish": 82
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 100,
+              "deadline": 120,
+              "remaining": 0,
+              "finish": 106
+            },
+            {
+              "task": "Flow",
+              "index": 1,
+              "release": 100,
+              "deadline": 115,
+              "remaining": 0,
+              "finish": 104
+            },
+            {
+              "task": "AI",
+              "index": 2,
+              "release": 100,
+              "deadline": 180,
+              "remaining": 0,
+              "finish": 114
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 120,
+              "deadline": 140,
+              "remaining": 0,
+              "finish": 122
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 140,
+              "deadline": 160,
+              "remaining": 0,
+              "finish": 142
+            },
+            {
+              "task": "Flow",
+              "index": 1,
+              "release": 150,
+              "deadline": 165,
+              "remaining": 0,
+              "finish": 154
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 160,
+              "deadline": 180,
+              "remaining": 0,
+              "finish": 162
+            },
+            {
+              "task": "Safety",
+              "index": 0,
+              "release": 180,
+              "deadline": 200,
+              "remaining": 0,
+              "finish": 182
+            }
+          ],
+          "misses": [],
+          "timeline": [
+            {
+              "start": 0,
+              "end": 4,
+              "task": "Flow"
+            },
+            {
+              "start": 4,
+              "end": 6,
+              "task": "Safety"
+            },
+            {
+              "start": 6,
+              "end": 14,
+              "task": "AI"
+            },
+            {
+              "start": 14,
+              "end": 20,
+              "task": "TU701-0"
+            },
+            {
+              "start": 20,
+              "end": 22,
+              "task": "Safety"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "task": "TU701-0"
+            },
+            {
+              "start": 24,
+              "end": 32,
+              "task": "TU703-0"
+            },
+            {
+              "start": 32,
+              "end": 40,
+              "task": "TU702-0"
+            },
+            {
+              "start": 40,
+              "end": 42,
+              "task": "Safety"
+            },
+            {
+              "start": 42,
+              "end": 50,
+              "task": "idle"
+            },
+            {
+              "start": 50,
+              "end": 54,
+              "task": "Flow"
+            },
+            {
+              "start": 54,
+              "end": 60,
+              "task": "idle"
+            },
+            {
+              "start": 60,
+              "end": 62,
+              "task": "Safety"
+            },
+            {
+              "start": 62,
+              "end": 80,
+              "task": "idle"
+            },
+            {
+              "start": 80,
+              "end": 82,
+              "task": "Safety"
+            },
+            {
+              "start": 82,
+              "end": 100,
+              "task": "idle"
+            },
+            {
+              "start": 100,
+              "end": 104,
+              "task": "Flow"
+            },
+            {
+              "start": 104,
+              "end": 106,
+              "task": "Safety"
+            },
+            {
+              "start": 106,
+              "end": 114,
+              "task": "AI"
+            },
+            {
+              "start": 114,
+              "end": 120,
+              "task": "idle"
+            },
+            {
+              "start": 120,
+              "end": 122,
+              "task": "Safety"
+            },
+            {
+              "start": 122,
+              "end": 140,
+              "task": "idle"
+            },
+            {
+              "start": 140,
+              "end": 142,
+              "task": "Safety"
+            },
+            {
+              "start": 142,
+              "end": 150,
+              "task": "idle"
+            },
+            {
+              "start": 150,
+              "end": 154,
+              "task": "Flow"
+            },
+            {
+              "start": 154,
+              "end": 160,
+              "task": "idle"
+            },
+            {
+              "start": 160,
+              "end": 162,
+              "task": "Safety"
+            },
+            {
+              "start": 162,
+              "end": 180,
+              "task": "idle"
+            },
+            {
+              "start": 180,
+              "end": 182,
+              "task": "Safety"
+            },
+            {
+              "start": 182,
+              "end": 200,
+              "task": "idle"
+            }
+          ],
+          "soft_jobs": [
+            {
+              "id": "TU702-0",
+              "risk": 0.0004211904369247471,
+              "release": 0,
+              "cost": 8,
+              "order": 0,
+              "remaining": 0,
+              "finish": 40
+            },
+            {
+              "id": "TU703-0",
+              "risk": 0.2826036478893672,
+              "release": 0,
+              "cost": 8,
+              "order": 1,
+              "remaining": 0,
+              "finish": 32
+            },
+            {
+              "id": "TU701-0",
+              "risk": 0.934705053479966,
+              "release": 0,
+              "cost": 8,
+              "order": 2,
+              "remaining": 0,
+              "finish": 24
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "periodic_observations": [
+    {
+      "task": "FlightMonitor",
+      "period_ms": 100.0,
+      "deadline_ms": 100.0,
+      "execution_ms": 0.017000013031065464,
+      "jitter_ms": 0.000600004568696022,
+      "response_ms": 0.017600017599761486,
+      "deadline_missed": false,
+      "state": {
+        "snapshots_sent": 0
+      }
+    },
+    {
+      "task": "PassengerMonitor",
+      "period_ms": 500.0,
+      "deadline_ms": 500.0,
+      "execution_ms": 0.0009998911991715431,
+      "jitter_ms": 0.000700005330145359,
+      "response_ms": 0.0016998965293169022,
+      "deadline_missed": false,
+      "state": {
+        "snapshots_sent": 0
+      }
+    },
+    {
+      "task": "FlightMonitor",
+      "period_ms": 100.0,
+      "deadline_ms": 100.0,
+      "execution_ms": 0.004500034265220165,
+      "jitter_ms": 3.05380008649081,
+      "response_ms": 3.05830012075603,
+      "deadline_missed": false,
+      "state": {
+        "snapshots_sent": 0
+      }
+    },
+    {
+      "task": "FlightMonitor",
+      "period_ms": 100.0,
+      "deadline_ms": 100.0,
+      "execution_ms": 0.003200024366378784,
+      "jitter_ms": 13.34510010201484,
+      "response_ms": 13.348300126381218,
+      "deadline_missed": false,
+      "state": {
+        "snapshots_sent": 0
+      }
+    },
+    {
+      "task": "FlightMonitor",
+      "period_ms": 100.0,
+      "deadline_ms": 100.0,
+      "execution_ms": 0.0039000296965241432,
+      "jitter_ms": 8.549900143407285,
+      "response_ms": 8.55380017310381,
+      "deadline_missed": false,
+      "state": {
+        "snapshots_sent": 0
+      }
+    }
+  ]
+}

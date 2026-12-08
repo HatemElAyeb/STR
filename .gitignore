@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.tools/
+vendor/
+tools.zip
+reference_text/
+airport_posix
+*.exe
+livrables/Rapport_AI_Smart_Airport.pdf
